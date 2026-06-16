@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <title>Qenani Fiscal Newsroom</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{--bg:#f3f6fb;--paper:#fff;--ink:#122033;--muted:#627089;--line:#dbe4f0;--blue:#0b3a75;--blue2:#0f5eaa;--red:#d71920;--green:#0d8f61;--orange:#c77700;--shadow:0 18px 45px rgba(18,32,51,.09);--radius:20px}
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff 0,#f7faff 190px,#f3f6fb 100%);min-height:100vh}.topline{height:5px;background:linear-gradient(90deg,var(--red),var(--blue),var(--blue2))}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;box-shadow:0 8px 24px rgba(18,32,51,.04)}
+    .nav{max-width:1600px;margin:0 auto;padding:18px 26px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.logo{display:flex;align-items:center;gap:12px}.logo-mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--red),var(--blue));color:#fff;display:grid;place-items:center;font-weight:900;box-shadow:0 10px 25px rgba(11,58,117,.25)}.logo h1{margin:0;font-size:22px;letter-spacing:-.5px;color:#0e2647}.logo p{margin:2px 0 0;font-size:12px;color:var(--muted)}
+    .navlinks{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.chip{text-decoration:none;display:inline-flex;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--muted);font-size:13px;font-weight:800}
+    .ticker{background:#fff;border-bottom:1px solid var(--line)}.ticker-inner{max-width:1600px;margin:0 auto;padding:8px 26px;display:flex;gap:18px;white-space:nowrap;color:#53657e;font-size:12px}.ticker b{color:var(--red)}
+    main{max-width:1600px;margin:0 auto;padding:24px 26px 42px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-bottom:18px}.headline{background:linear-gradient(135deg,#0b3a75,#0f5eaa);color:#fff;border-radius:26px;padding:26px;box-shadow:var(--shadow);position:relative;overflow:hidden}.headline:after{content:"";position:absolute;right:-100px;bottom:-120px;width:330px;height:330px;border-radius:50%;background:rgba(255,255,255,.12)}.kicker{display:inline-block;background:var(--red);padding:6px 10px;font-size:12px;font-weight:900;letter-spacing:.08em;border-radius:7px;text-transform:uppercase}.headline h2{font-size:36px;line-height:1.05;max-width:780px;margin:14px 0 10px;letter-spacing:-1.2px}.headline p{margin:0;color:#dbeafe;max-width:850px;line-height:1.55}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.kpi{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:var(--shadow)}.kpi span{font-size:12px;color:var(--muted);font-weight:900;text-transform:uppercase;letter-spacing:.05em}.kpi strong{display:block;margin-top:10px;font-size:25px;color:#0e2647}
+    .layout{display:grid;grid-template-columns:430px 1fr;gap:18px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}.card-head{padding:17px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:center;background:linear-gradient(180deg,#fff,#f9fbfe)}.card-head h3{margin:0;font-size:16px;color:#0e2647}.body{padding:18px}
+    label{display:block;margin:13px 0 7px;color:#3c4e67;font-weight:900;font-size:13px}input,select,textarea{width:100%;border:1px solid var(--line);border-radius:14px;padding:12px;background:#fff;color:var(--ink);outline:none;font-size:14px}textarea{height:96px;resize:vertical;font-family:Consolas,monospace;font-size:12px}input:focus,select:focus,textarea:focus{border-color:#83b7ee;box-shadow:0 0 0 4px rgba(15,94,170,.12)}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hint{margin-top:8px;color:var(--muted);font-size:12px;line-height:1.45;background:#fff8e8;border:1px solid #f2d58c;border-radius:12px;padding:10px}.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+    button{border:0;border-radius:12px;padding:11px 13px;color:#fff;font-weight:900;background:var(--blue);cursor:pointer;transition:.15s;box-shadow:0 8px 20px rgba(11,58,117,.12)}button:hover{transform:translateY(-1px);filter:brightness(1.05)}button:disabled{opacity:.55;cursor:not-allowed;transform:none}button.red{background:var(--red)}button.green{background:var(--green)}button.soft{background:#eef5ff;color:#0b3a75;border:1px solid #cfe1f7;box-shadow:none}button.orange{background:var(--orange)}
+    .status{margin-top:14px;padding:12px;border-radius:13px;border:1px solid var(--line);background:#f8fbff;color:var(--muted);font-size:13px;white-space:pre-wrap;line-height:1.45}.status.ok{border-color:#b9e8cf;background:#effaf4;color:#0d6b4a}.status.err{border-color:#ffbcc1;background:#fff2f3;color:#a10d17}.status.warn{border-color:#f3d28a;background:#fff9e8;color:#805000}
+    .toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);background:#fff}.toolbar input{max-width:410px}.tablewrap{overflow:auto;max-height:690px}table{width:100%;border-collapse:collapse;min-width:1260px;background:#fff}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid #edf2f7;font-size:13px;vertical-align:top}th{position:sticky;top:0;z-index:5;background:#f3f7fc;color:#38506e;font-size:12px;text-transform:uppercase;letter-spacing:.04em;border-bottom:1px solid var(--line)}tbody tr:hover td{background:#fbfdff}.mono{font-family:Consolas,monospace;font-size:12px}.amount{font-weight:900;color:#0d6b4a}.pill{display:inline-flex;padding:5px 8px;border-radius:999px;background:#eef5ff;color:#0b3a75;border:1px solid #cfe1f7;font-weight:800;font-size:12px}.actions{display:flex;gap:7px;flex-wrap:wrap}
+    dialog{width:min(1160px,95vw);border:1px solid var(--line);border-radius:22px;padding:0;background:#fff;color:var(--ink);box-shadow:0 30px 90px rgba(18,32,51,.28)}dialog::backdrop{background:rgba(18,32,51,.50)}.modal-head{padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);background:#f9fbfe}.modal-body{padding:18px;max-height:74vh;overflow:auto}pre{margin:0;padding:14px;border-radius:14px;border:1px solid var(--line);background:#f7faff;color:#122033;overflow:auto;font-size:12px}.small{font-size:12px;color:var(--muted)}.switch{display:flex;align-items:center;gap:9px;margin-top:12px;color:#3c4e67;font-size:13px;font-weight:800}.switch input{width:auto}
+    .admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.admin-list{overflow:auto;max-height:350px}.admin-list table{min-width:900px}.dangerText{color:#a10d17;font-weight:800}
+    @media(max-width:1080px){.layout,.hero{grid-template-columns:1fr}.kpis{grid-template-columns:1fr}main{padding:16px}.headline h2{font-size:30px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="nav">
+      <div class="logo"><div class="logo-mark">QF</div><div><h1>Qenani Fiscal Newsroom</h1><p>SelfCare · Multi-user · Subscriptions · Article-level reports</p></div></div>
+      <div class="navlinks">
+        <span class="chip">{{ user.username }} · {{ user.role }}</span>
+        <span class="chip">{{ user.subscription_type }} · limit {{ user.company_limit }}</span>
+        {% if is_admin %}<button class="soft" onclick="openAdmin()">Admin përdorues</button>{% endif %}
+        <a class="chip" href="/logout">Dil</a>
+      </div>
+    </div>
+  </header>
+  <div class="ticker"><div class="ticker-inner"><span><b>LIVE</b> Fiscal desk</span><span>Trial / monthly / yearly</span><span>Limit ndërmarrjesh për user</span><span>1 faturë me 2 artikuj = 2 rreshta në Excel</span></div></div>
+
+  <main>
+    <section class="hero">
+      <div class="headline">
+        <span class="kicker">Fiscal Intelligence</span>
+        <h2>Portal raportesh me përdorues, abonime dhe eksport artikujsh.</h2>
+        <p>Ruaj Bearer për çdo ndërmarrje, kufizo numrin e ndërmarrjeve sipas abonimit, dhe nxirr raporte Excel/CSV ku artikujt ndahen në rreshta të veçantë.</p>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><span>Fatura</span><strong id="kpiCount">0</strong></div>
+        <div class="kpi"><span>Total listë</span><strong id="kpiTotal">0</strong></div>
+        <div class="kpi"><span>Filtër</span><strong id="kpiFilter">-</strong></div>
+      </div>
+    </section>
+
+    <section class="layout">
+      <aside class="card">
+        <div class="card-head"><h3>Panel kontrolli</h3><span class="small">Bearer vault</span></div>
+        <div class="body">
+          <label>Ndërmarrja / NIPT i ruajtur</label>
+          <select id="companySelect"><option value="">-- Zgjidh ndërmarrje --</option></select>
+          <div class="row"><div><label>NIPT</label><input id="companyNipt" placeholder="p.sh. M02516201Q"></div><div><label>Emri subjektit</label><input id="companyName" placeholder="Emri"></div></div>
+          <label>JWT Token / Bearer</label>
+          <textarea id="token" placeholder="Ngjit token-in këtu. Programi pranon edhe 'Bearer ...'"></textarea>
+          <div class="btns"><button id="btnSaveCompany" class="soft" type="button">Ruaj / Përditëso Bearer</button><button id="btnDeleteCompany" class="soft" type="button">Fshi ndërmarrje</button></div>
+          <div class="hint">Nëse merr 403, zgjidh ndërmarrjen, vendos Bearer të ri dhe kliko ruaj. Limiti i ndërmarrjeve kontrollohet sipas abonimit të userit.</div>
+
+          <label>Tipi</label><select id="entity"><option value="SALES_INVOICE">Fatura shitje</option><option value="PURCHASE_INVOICE">Fatura blerje</option></select>
+          <div class="row"><div><label>Data nga</label><input id="dateFrom" value="01.06.2026"></div><div><label>Data deri</label><input id="dateTo" value="" placeholder="bosh = hapur"></div></div>
+          <div class="row"><div><label>Faqja</label><input id="page" type="number" min="1" value="1"></div><div><label>Rreshta</label><input id="perPage" type="number" min="1" max="200" value="10"></div></div>
+          <label class="switch"><input id="includeDetails" type="checkbox" checked> Për export merr edhe detajet</label>
+          <label class="switch"><input id="pdfFallback" type="checkbox" checked> Nxirr artikujt / monedhën / kursin nga PDF</label>
+          <div class="btns"><button id="btnLoad" class="red">Merr faturat</button><button id="btnXlsx" class="green">Excel artikuj</button><button id="btnCsv" class="soft">CSV artikuj</button><button id="btnDebug" class="soft">Debug</button></div>
+          <div id="status" class="status">Gati. Zgjidh ose ruaj një ndërmarrje.</div>
+        </div>
+      </aside>
+
+      <section class="card">
+        <div class="toolbar"><div><strong>Lista e faturave</strong><div class="small" id="countLabel">0 rreshta</div></div><input id="search" placeholder="Kërko NIPT, klient, FIC, total, datë..."></div>
+        <div class="tablewrap">
+          <table><thead><tr><th>ID</th><th>Data</th><th>Nr.</th><th>Shitësi</th><th>Blerësi</th><th>Total</th><th>TVSH</th><th>NIVF/FIC</th><th>Veprime</th></tr></thead><tbody id="tbody"><tr><td colspan="9" class="small">Nuk ka të dhëna akoma.</td></tr></tbody></table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="modal"><div class="modal-head"><strong id="modalTitle">Detaj</strong><button class="soft" onclick="modal.close()">Mbyll</button></div><div class="modal-body"><pre id="modalPre"></pre></div></dialog>
+
+  <dialog id="adminModal">
+    <div class="modal-head"><strong>Admin · Përdorues dhe abonime</strong><button class="soft" onclick="adminModal.close()">Mbyll</button></div>
+    <div class="modal-body">
+      <div class="admin-grid">
+        <div>
+          <label>ID user</label><input id="adminUserId" placeholder="bosh për user të ri" readonly>
+          <div class="row"><div><label>Username</label><input id="adminUsername"></div><div><label>Emër</label><input id="adminFullName"></div></div>
+          <div class="row"><div><label>Password i ri</label><input id="adminPassword" placeholder="vetëm nëse do ndryshim"></div><div><label>Role</label><select id="adminRole"><option value="user">user</option><option value="admin">admin</option></select></div></div>
+          <div class="row"><div><label>Abonimi</label><select id="adminSubType"><option value="trial">trial</option><option value="monthly">monthly</option><option value="yearly">yearly</option><option value="lifetime">lifetime</option></select></div><div><label>Status</label><select id="adminSubStatus"><option value="active">active</option><option value="paused">paused</option><option value="expired">expired</option></select></div></div>
+          <div class="row"><div><label>Fillon</label><input id="adminSubStart" type="date"></div><div><label>Mbaron</label><input id="adminSubEnd" type="date"></div></div>
+          <div class="row"><div><label>Limit ndërmarrjesh</label><input id="adminCompanyLimit" type="number" value="3"></div><div><label>Aktiv?</label><select id="adminActive"><option value="1">Po</option><option value="0">Jo</option></select></div></div>
+          <div class="btns"><button class="green" onclick="saveAdminUser()">Ruaj user</button><button class="soft" onclick="newAdminUser()">User i ri</button><button class="red" onclick="deleteAdminUser()">Fshi user</button></div>
+          <div class="hint">Trial/mujor/vjetor kontrollohen me datën e mbarimit dhe statusin. Limiti p.sh. 3 ndalon userin të ruajë më shumë se 3 ndërmarrje.</div>
+        </div>
+        <div class="admin-list">
+          <table><thead><tr><th>ID</th><th>User</th><th>Role</th><th>Abonim</th><th>Limit</th><th>Ndërm.</th><th>Aktiv</th></tr></thead><tbody id="adminUsersBody"></tbody></table>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+<script>
+let invoices=[], rawResponse=null, companies=[], selectedCompanyId=null, adminUsers=[]; const el=id=>document.getElementById(id);
+function setStatus(msg,type=''){const s=el('status');s.className='status '+type;s.textContent=msg}
+function getToken(){return el('token').value.trim().replace(/^Bearer\s+/i,'')}
+function basePayload(){return {token:getToken(),entity:el('entity').value,dateFrom:el('dateFrom').value.trim(),dateTo:el('dateTo').value.trim(),page:Number(el('page').value||1),perPage:Number(el('perPage').value||10),includeDetails:el('includeDetails').checked,pdfFallback:el('pdfFallback').checked}}
+function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[m]))}
+function asNumber(v){if(v===null||v===undefined||v==='')return 0;const n=Number(String(v).replaceAll(',','').replace(/\s/g,''));return isNaN(n)?0:n}
+function updateKpis(rows){el('kpiCount').textContent=rows.length;const total=rows.reduce((s,x)=>s+asNumber(x.total_fature),0);el('kpiTotal').textContent=total?total.toLocaleString('en-US'):'0';el('kpiFilter').textContent=`${el('dateFrom').value||'-'} → ${el('dateTo').value||'sot+'}`}
+function renderTable(){const q=el('search').value.trim().toLowerCase();const rows=invoices.filter(x=>JSON.stringify(x).toLowerCase().includes(q));el('countLabel').textContent=`${rows.length} rreshta`;updateKpis(rows);if(!rows.length){el('tbody').innerHTML=`<tr><td colspan="9" class="small">Nuk ka rreshta.</td></tr>`;return}el('tbody').innerHTML=rows.map(inv=>`<tr><td class="mono">${esc(inv.id)}</td><td>${esc(inv.data||inv.data_regjistrim||'')}</td><td><span class="pill">${esc(inv.nr_fature||'')}</span></td><td>${esc(inv.shites_emri||'')}<br><span class="small mono">${esc(inv.shites_nipt||'')}</span></td><td>${esc(inv.bleres_emri||'')}<br><span class="small mono">${esc(inv.bleres_nipt||'')}</span></td><td class="amount">${esc(inv.total_fature||'')}</td><td>${esc(inv.tvsh_fature||'')}</td><td class="mono">${esc(inv.nivf_fic||'')}</td><td><div class="actions"><button class="soft" onclick="showDetail('${esc(inv.id)}')">Detaj</button><button onclick="downloadPdf('${esc(inv.id)}')">PDF</button></div></td></tr>`).join('')}
+async function loadCompanies(){try{const r=await fetch('/api/companies');const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');companies=d.companies||[];el('companySelect').innerHTML='<option value="">-- Zgjidh ndërmarrje --</option>'+companies.map(c=>`<option value="${c.id}">${esc(c.nipt)} · ${esc(c.name)}</option>`).join('')}catch(e){setStatus('Gabim ndërmarrje: '+e.message,'err')}}
+async function selectCompany(){const id=el('companySelect').value;selectedCompanyId=id||null;if(!id){el('companyNipt').value='';el('companyName').value='';el('token').value='';return}const basic=companies.find(c=>String(c.id)===String(id));if(basic){el('companyNipt').value=basic.nipt||'';el('companyName').value=basic.name||''}try{const r=await fetch(`/api/companies/${id}/token`);const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');el('token').value=d.company.token||'';setStatus(`U ngarkua Bearer për ${d.company.nipt}`,'ok')}catch(e){setStatus('Gabim token: '+e.message,'err')}}
+async function saveCompany(){const token=getToken(),nipt=el('companyNipt').value.trim(),name=el('companyName').value.trim();if(!nipt||!token){setStatus('Vendos NIPT dhe Bearer.','err');return}try{const r=await fetch('/api/companies',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:selectedCompanyId,nipt,name,token})});const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');await loadCompanies();setStatus(`Bearer u ruajt për ${nipt}.`,'ok')}catch(e){setStatus('Gabim ruajtje: '+e.message,'err')}}
+async function deleteCompany(){if(!selectedCompanyId){setStatus('Zgjidh ndërmarrje.','err');return}if(!confirm('Fshi këtë ndërmarrje?'))return;try{const r=await fetch(`/api/companies/${selectedCompanyId}`,{method:'DELETE'});const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');selectedCompanyId=null;el('companyNipt').value='';el('companyName').value='';el('token').value='';await loadCompanies();setStatus('U fshi.','ok')}catch(e){setStatus('Gabim fshirje: '+e.message,'err')}}
+async function loadInvoices(){if(!getToken()){setStatus('Vendos ose zgjidh Bearer.','err');return}setStatus('Duke marrë faturat...','warn');el('btnLoad').disabled=true;try{const r=await fetch('/api/invoices',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(basePayload())});const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');invoices=d.invoices||[];rawResponse=d.raw;renderTable();setStatus(`OK. U morën ${invoices.length} fatura.`,'ok')}catch(e){setStatus('Gabim: '+e.message,'err')}finally{el('btnLoad').disabled=false}}
+async function showDetail(id){setStatus(`Duke marrë detajin ${id}...`,'warn');try{const r=await fetch('/api/detail',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...basePayload(),id})});const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');el('modalTitle').textContent='Detaj fature '+id;el('modalPre').textContent=JSON.stringify({header:d.header,artikuj:d.items,shenim:(d.items&&d.items.length)?'Në export kjo faturë del me aq rreshta sa artikuj ka.':'Nuk u gjetën artikuj nga PDF/API.'},null,2);modal.showModal();setStatus('Detaji u mor.','ok')}catch(e){setStatus('Gabim detaj: '+e.message,'err')}}
+async function downloadPdf(id){setStatus(`Duke gjeneruar PDF ${id}...`,'warn');try{const r=await fetch('/api/pdf',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...basePayload(),id})});if(!r.ok){let msg=await r.text();try{msg=JSON.parse(msg).error||msg}catch(e){}throw new Error(msg)}const blob=await r.blob(),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`fatura_${el('entity').value}_${id}.pdf`;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);setStatus('PDF u shkarkua.','ok')}catch(e){setStatus('Gabim PDF: '+e.message,'err')}}
+async function exportFile(format){if(!getToken()){setStatus('Vendos ose zgjidh Bearer.','err');return}setStatus(`Duke krijuar ${format.toUpperCase()}...`,'warn');try{const p=basePayload();p.format=format;p.maxDetails=200;const r=await fetch('/api/export',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});if(!r.ok){let msg=await r.text();try{msg=JSON.parse(msg).error||msg}catch(e){}throw new Error(msg)}const blob=await r.blob(),url=URL.createObjectURL(blob),a=document.createElement('a'),ext=format==='csv'?'csv':'xlsx';a.href=url;a.download=`selfcare_artikuj_${el('entity').value}.${ext}`;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);setStatus(`Export ${format.toUpperCase()} u shkarkua. Nëse fatura ka 2 artikuj del 2 rreshta.`,'ok')}catch(e){setStatus('Gabim export: '+e.message,'err')}}
+function showDebug(){el('modalTitle').textContent='Debug / raw response';el('modalPre').textContent=JSON.stringify(rawResponse||{msg:'Nuk ka response akoma.'},null,2);modal.showModal()}
+
+function newAdminUser(){['adminUserId','adminUsername','adminFullName','adminPassword','adminSubEnd'].forEach(id=>el(id).value='');el('adminRole').value='user';el('adminSubType').value='trial';el('adminSubStatus').value='active';el('adminSubStart').value=new Date().toISOString().slice(0,10);el('adminCompanyLimit').value=3;el('adminActive').value='1'}
+function fillAdminUser(u){el('adminUserId').value=u.id;el('adminUsername').value=u.username;el('adminFullName').value=u.full_name||'';el('adminPassword').value='';el('adminRole').value=u.role;el('adminSubType').value=u.subscription_type;el('adminSubStatus').value=u.subscription_status;el('adminSubStart').value=(u.subscription_start||'').slice(0,10);el('adminSubEnd').value=(u.subscription_end||'').slice(0,10);el('adminCompanyLimit').value=u.company_limit;el('adminActive').value=u.is_active?'1':'0'}
+async function loadAdminUsers(){const r=await fetch('/api/admin/users');const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');adminUsers=d.users||[];el('adminUsersBody').innerHTML=adminUsers.map(u=>`<tr onclick='fillAdminUser(${JSON.stringify(u).replaceAll("'","&#039;")})'><td>${u.id}</td><td><b>${esc(u.username)}</b><br><span class="small">${esc(u.full_name||'')}</span></td><td>${esc(u.role)}</td><td>${esc(u.subscription_type)}<br><span class="small">${esc(u.subscription_end||'pa afat')}</span></td><td>${u.company_limit}</td><td>${u.company_count}</td><td>${u.is_active?'Po':'Jo'}</td></tr>`).join('')}
+async function openAdmin(){try{await loadAdminUsers();newAdminUser();adminModal.showModal()}catch(e){setStatus('Admin error: '+e.message,'err')}}
+async function saveAdminUser(){try{const payload={id:el('adminUserId').value||null,username:el('adminUsername').value.trim(),full_name:el('adminFullName').value.trim(),password:el('adminPassword').value,role:el('adminRole').value,subscription_type:el('adminSubType').value,subscription_status:el('adminSubStatus').value,subscription_start:el('adminSubStart').value,subscription_end:el('adminSubEnd').value,company_limit:Number(el('adminCompanyLimit').value||3),is_active:el('adminActive').value==='1'};const r=await fetch('/api/admin/users',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');await loadAdminUsers();newAdminUser();setStatus('User u ruajt.','ok')}catch(e){setStatus('Gabim user: '+e.message,'err')}}
+async function deleteAdminUser(){const id=el('adminUserId').value;if(!id){setStatus('Zgjidh user.','err');return}if(!confirm('Fshi userin dhe ndërmarrjet e tij?'))return;try{const r=await fetch(`/api/admin/users/${id}`,{method:'DELETE'});const d=await r.json();if(!d.ok)throw new Error(d.error||'Gabim');await loadAdminUsers();newAdminUser();setStatus('User u fshi.','ok')}catch(e){setStatus('Gabim fshirje user: '+e.message,'err')}}
+el('btnLoad').addEventListener('click',loadInvoices);el('btnXlsx').addEventListener('click',()=>exportFile('xlsx'));el('btnCsv').addEventListener('click',()=>exportFile('csv'));el('btnDebug').addEventListener('click',showDebug);el('search').addEventListener('input',renderTable);el('companySelect').addEventListener('change',selectCompany);el('btnSaveCompany').addEventListener('click',saveCompany);el('btnDeleteCompany').addEventListener('click',deleteCompany);loadCompanies();
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="sq">
+<head>
+  <meta charset="utf-8">
+  <title>Login · Qenani Fiscal Newsroom</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <style>
+    :root{--blue:#0b3a75;--blue2:#0f5eaa;--red:#d71920;--line:#dbe4f0;--muted:#627089;--ink:#122033}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:radial-gradient(circle at 20% 20%,rgba(215,25,32,.10),transparent 30%),radial-gradient(circle at 80% 10%,rgba(11,58,117,.14),transparent 35%),linear-gradient(180deg,#fff,#f3f6fb)}
+    .box{width:min(450px,92vw);background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 24px 70px rgba(18,32,51,.14);overflow:hidden}
+    .top{height:7px;background:linear-gradient(90deg,var(--red),var(--blue),var(--blue2))}
+    .body{padding:30px}.mark{width:58px;height:58px;border-radius:18px;background:linear-gradient(135deg,var(--red),var(--blue));color:#fff;display:grid;place-items:center;font-weight:900;margin-bottom:16px}
+    h1{margin:0;font-size:26px;letter-spacing:-.8px}p{margin:8px 0 22px;color:var(--muted);line-height:1.5}
+    label{display:block;margin:14px 0 7px;font-weight:800;font-size:13px;color:#3c4e67}
+    input{width:100%;border:1px solid var(--line);border-radius:14px;padding:13px;outline:none;font-size:15px}
+    input:focus{border-color:#83b7ee;box-shadow:0 0 0 4px rgba(15,94,170,.12)}
+    button{width:100%;margin-top:18px;border:0;border-radius:14px;padding:14px;background:var(--blue);color:white;font-weight:900;font-size:15px;cursor:pointer}
+    .err{background:#fff2f3;color:#9e0b15;border:1px solid #ffbcc1;border-radius:12px;padding:11px;margin-bottom:12px;font-size:13px}
+    .note{margin-top:14px;font-size:12px;color:var(--muted);line-height:1.45}
+  </style>
+</head>
+<body>
+  <form class="box" method="post" action="/login">
+    <div class="top"></div>
+    <div class="body">
+      <div class="mark">QF</div>
+      <h1>Qenani Fiscal Newsroom</h1>
+      <p>Portal fiskal me përdorues, abonime dhe raporte Excel/CSV.</p>
+      {% if error %}<div class="err">{{ error }}</div>{% endif %}
+      <label>Username</label>
+      <input name="username" value="rubin" autocomplete="username">
+      <label>Password</label>
+      <input name="password" type="password" autocomplete="current-password">
+      <button type="submit">Hyr në program</button>
+      <div class="note">Bearer-at ruhen të enkriptuar lokalisht ose në Railway Volume.</div>
+    </div>
+  </form>
+</body>
+</html>
